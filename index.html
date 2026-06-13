@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>San Felipe del Progreso | Sitios Turisticos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="inicio">
+    <nav class="navbar" aria-label="Menu principal">
+      <a class="brand" href="#inicio">San Felipe</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links" id="menu">
+        <li><a href="#sitios">Sitios</a></li>
+        <li><a href="#ubicaciones">Ubicacion</a></li>
+        <li><a href="#video">Video</a></li>
+        <li><a href="#tabla">Tabla</a></li>
+        <li><a href="#creditos">Creditos</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero">
+      <img src="assets/san-felipe-hero.png" alt="Collage turistico inspirado en San Felipe del Progreso">
+      <div class="hero-content">
+        <p class="eyebrow">Turismo local</p>
+        <h1>San Felipe del Progreso</h1>
+        <p>
+          Un recorrido por lugares representativos del municipio: historia, cultura mazahua,
+          espacios publicos, paisajes naturales y puntos perfectos para visitar en familia.
+        </p>
+        <a class="primary-action" href="#sitios">Ver recorrido</a>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="intro section">
+      <div>
+        <p class="eyebrow">Conoce el municipio</p>
+        <h2>Una ruta con identidad, tradicion y naturaleza</h2>
+      </div>
+      <p>
+        San Felipe del Progreso se encuentra al noroeste del Estado de Mexico. Sus sitios
+        turisticos mezclan arquitectura religiosa, espacios civicos, cultura mazahua y
+        escenarios naturales como la Presa de Tepetitlan.
+      </p>
+    </section>
+
+    <section class="section split">
+      <article class="info-panel">
+        <h2>Lo que puedes hacer</h2>
+        <ul class="check-list">
+          <li>Tomar fotografias en las letras de San Felipe del Progreso.</li>
+          <li>Visitar la iglesia y la presidencia municipal en la cabecera.</li>
+          <li>Conocer el Centro Ceremonial Mazahua y su valor cultural.</li>
+          <li>Disfrutar la vista natural de la Presa de Tepetitlan.</li>
+        </ul>
+      </article>
+      <article class="info-panel accent">
+        <h2>Ruta sugerida</h2>
+        <ol class="number-list">
+          <li>Inicia en la Presidencia Municipal.</li>
+          <li>Camina hacia la iglesia y las letras del municipio.</li>
+          <li>Visita el punto conocido como El Avion.</li>
+          <li>Continua al Centro Ceremonial Mazahua.</li>
+          <li>Termina el dia en la Presa de Tepetitlan.</li>
+        </ol>
+      </article>
+    </section>
+
+    <section class="section" id="sitios">
+      <div class="section-heading">
+        <p class="eyebrow">Lugares principales</p>
+        <h2>Sitios turisticos</h2>
+        <div class="filter-bar" aria-label="Filtro de sitios">
+          <button class="filter active" type="button" data-filter="todos">Todos</button>
+          <button class="filter" type="button" data-filter="cultura">Cultura</button>
+          <button class="filter" type="button" data-filter="centro">Centro</button>
+          <button class="filter" type="button" data-filter="naturaleza">Naturaleza</button>
+        </div>
+      </div>
+
+      <div class="site-grid">
+        <article class="place-card" data-category="centro">
+          <img src="assets/image.png" alt="Imagen de referencia del Avion">
+          <div>
+            <span>Centro</span>
+            <h3>El Avion</h3>
+            <p>Punto reconocido por habitantes y visitantes; se puede incluir como parada fotografica dentro del recorrido por la cabecera municipal.</p>
+          </div>
+        </article>
+        <article class="place-card" data-category="centro">
+          <img src="assets/palacio.JPG" alt="Imagen de referencia de edificio municipal">
+          <div>
+            <span>Centro</span>
+            <h3>La Presidencia</h3>
+            <p>Edificio civico ubicado en la cabecera municipal, ideal para comenzar el recorrido por el centro de San Felipe del Progreso.</p>
+          </div>
+        </article>
+        <article class="place-card" data-category="cultura">
+          <img src="assets/iglesia.jpeg" alt="Imagen de referencia de iglesia">
+          <div>
+            <span>Cultura</span>
+            <h3>La Iglesia</h3>
+            <p>Espacio religioso tradicional del centro, con valor historico y comunitario para las familias del municipio.</p>
+          </div>
+        </article>
+        <article class="place-card" data-category="cultura">
+          <img src="assets/centromazahua.jpeg" alt="Imagen de referencia de cultura mazahua">
+          <div>
+            <span>Cultura Mazahua</span>
+            <h3>Centro Ceremonial Mazahua</h3>
+            <p>Recinto cultural ubicado en la zona de Santa Ana Nichi, dedicado a conservar y mostrar la identidad del pueblo mazahua.</p>
+          </div>
+        </article>
+        <article class="place-card" data-category="centro">
+          <img src="assets/letras.jpg" alt="Imagen de referencia de letras turisticas">
+          <div>
+            <span>Fotografia</span>
+            <h3>Letras de San Felipe del Progreso</h3>
+            <p>Un lugar popular para tomarse fotos y recordar la visita al municipio, especialmente al recorrer el centro.</p>
+          </div>
+        </article>
+        <article class="place-card" data-category="naturaleza">
+          <img src="assets/presa.jpg" alt="Imagen de referencia de presa y paisaje natural">
+          <div>
+            <span>Naturaleza</span>
+            <h3>Presa de Tepetitlan</h3>
+            <p>Zona natural con paisaje de agua y areas abiertas; una parada tranquila para observar el entorno y convivir al aire libre.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section map-section" id="ubicaciones">
+      <div class="section-heading">
+        <p class="eyebrow">Donde queda</p>
+        <h2>Ubicacion de los sitios turisticos</h2>
+      </div>
+      <div class="map-layout">
+        <div class="location-list">
+          <a href="https://www.google.com/maps/search/Presidencia+Municipal+San+Felipe+del+Progreso" target="_blank" rel="noreferrer">Presidencia Municipal: cabecera de San Felipe del Progreso.</a>
+          <a href="https://www.google.com/maps/search/Iglesia+San+Felipe+del+Progreso" target="_blank" rel="noreferrer">Iglesia: zona centro del municipio.</a>
+          <a href="https://www.google.com/maps/search/Centro+Ceremonial+Mazahua+Santa+Ana+Nichi" target="_blank" rel="noreferrer">Centro Ceremonial Mazahua: area de Santa Ana Nichi.</a>
+          <a href="https://www.google.com/maps/search/Letras+San+Felipe+del+Progreso" target="_blank" rel="noreferrer">Letras: punto fotografico en la cabecera municipal.</a>
+          <a href="https://www.google.com/maps/search/Presa+de+Tepetitlan+San+Felipe+del+Progreso" target="_blank" rel="noreferrer">Presa de Tepetitlan: zona natural cercana a Tepetitlan.</a>
+          <a href="https://www.google.com/maps/search/El+Avion+San+Felipe+del+Progreso" target="_blank" rel="noreferrer">El Avion: referente local dentro del municipio.</a>
+        </div>
+        <iframe
+          title="Mapa de San Felipe del Progreso"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=San%20Felipe%20del%20Progreso%2C%20Estado%20de%20Mexico&output=embed">
+        </iframe>
+      </div>
+    </section>
+
+    <section class="section media-section" id="video">
+      <div class="section-heading">
+        <p class="eyebrow">Multimedia</p>
+        <h2>Video turistico</h2>
+      </div>
+      <div class="video-frame">
+        <iframe
+          title="Video sobre San Felipe del Progreso"
+          src="https://www.youtube.com/embed/RWlJOALuLIs"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen>
+        </iframe>
+      </div>  
+    </section>
+
+    <section class="section" id="tabla">
+      <div class="section-heading">
+        <p class="eyebrow">Resumen</p>
+        <h2>Tabla de sitios</h2>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Sitio turistico</th>
+              <th>Tipo</th>
+              <th>Donde queda</th>
+              <th>Actividad recomendada</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>El Avion</td>
+              <td>Referente local</td>
+              <td>San Felipe del Progreso</td>
+              <td>Fotografia y paseo</td>
+            </tr>
+            <tr>
+              <td>La Presidencia</td>
+              <td>Civico</td>
+              <td>Cabecera municipal</td>
+              <td>Inicio de recorrido</td>
+            </tr>
+            <tr>
+              <td>La Iglesia</td>
+              <td>Religioso e historico</td>
+              <td>Zona centro</td>
+              <td>Visita cultural</td>
+            </tr>
+            <tr>
+              <td>Centro Ceremonial Mazahua</td>
+              <td>Cultural</td>
+              <td>Santa Ana Nichi</td>
+              <td>Aprender sobre identidad mazahua</td>
+            </tr>
+            <tr>
+              <td>Letras de San Felipe del Progreso</td>
+              <td>Fotografico</td>
+              <td>Cabecera municipal</td>
+              <td>Fotos de recuerdo</td>
+            </tr>
+            <tr>
+              <td>Presa de Tepetitlan</td>
+              <td>Natural</td>
+              <td>Tepetitlan</td>
+              <td>Vista, descanso y convivencia</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="creditos">
+    <p class="eyebrow">Merito a los creadores</p>
+    <h2>Creditos</h2>
+    <p>
+      Pagina web creada por: <strong>Katia Marlene Sanchez Castulo</strong> y
+      <strong>Alejandra Moreno Vicente</strong>.
+    </p>
+    <p class="small">Proyecto escolar sobre sitios turisticos de San Felipe del Progreso.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
