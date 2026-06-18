@@ -47,3 +47,63 @@ const observer = new IntersectionObserver(
 );
 
 sections.forEach((section) => observer.observe(section));
+
+// ========================================
+// VALIDACIÓN Y ENVÍO DEL FORMULARIO DE CONTACTO
+// ========================================
+const contactForm = document.getElementById("contact-form");
+
+if (contactForm) {
+  contactForm.addEventListener("submit", async (e) => {
+    e.preventDefault();
+
+    // Obtener valores del formulario y validar
+    const nombre = document.getElementById("nombre").value.trim();
+    const correo = document.getElementById("correo").value.trim();
+    const mensaje = document.getElementById("mensaje").value.trim();
+
+    // Validación básica del cliente
+    if (!nombre || !correo || !mensaje) {
+      alert("Por favor, completa todos los campos del formulario.");
+      return;
+    }
+
+    // Validación del formato de correo electrónico
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailRegex.test(correo)) {
+      alert("Por favor, ingresa un correo electrónico válido.");
+      return;
+    }
+
+    // Envío del formulario al servidor
+    try {
+      const response = await fetch("/submit", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          nombre: nombre,
+          correo: correo,
+          mensaje: mensaje,
+        }),
+      });
+
+      const result = await response.json();
+      const message = result && result.message ? result.message : "Ocurrió un error al enviar el mensaje. Inténtalo nuevamente.";
+
+      if (response.ok && result.success) {
+        // Mensaje de éxito
+        alert("Tu mensaje ha sido enviado correctamente.");
+        // Limpiar el formulario
+        contactForm.reset();
+      } else {
+        // Mensaje de error
+        alert(message);
+      }
+    } catch (error) {
+      console.error("Error al enviar el formulario:", error);
+      alert("Ocurrió un error al enviar el mensaje. Inténtalo nuevamente.");
+    }
+  });
+}
